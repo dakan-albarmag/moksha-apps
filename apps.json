@@ -16,12 +16,12 @@
     {
       "id": "monadi",
       "name": "المنادي",
-      "versionCode": 87,
-      "versionName": "2.76",
-      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.76/AlMonadi.apk",
-      "md5": "41123bde40826472bbd2579edff4c4a0",
+      "versionCode": 88,
+      "versionName": "2.77",
+      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.77/AlMonadi.apk",
+      "md5": "40340e4c64cc5077f908ee9df316d811",
       "size": 19404188,
-      "note": "إضافة إيقاف مؤقت ونهائي لصوت الأذكار، وإيقافه عند مغادرة الشاشة أو التطبيق.",
+      "note": "تحكم صوت الأذكار: تشغيل وإيقاف فقط",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/FX2T4hzFMYQ"
     },
