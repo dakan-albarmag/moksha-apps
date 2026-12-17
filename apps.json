@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-17",
+  "apps": [
+    {
+      "id": "kasban",
+      "name": "كسبان برو",
+      "versionCode": 69,
+      "versionName": "3.41",
+      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/kasban-3.41/kasban-3.41.apk",
+      "md5": "2957553e19b4cdb4d562a195a73cddc9",
+      "size": 9034735,
+      "note": "",
+      "supportPhone": ""
+    },
+    {
+      "id": "monadi",
+      "name": "المنادي",
+      "versionCode": 69,
+      "versionName": "2.58",
+      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.58/monadi-2.58.apk",
+      "md5": "e327ab5e8ed921ce487fb919dde74427",
+      "size": 19355036,
+      "note": ""
+    },
+    {
+      "id": "salawat",
+      "name": "الصلاة على الحبيب",
+      "versionCode": 8,
+      "versionName": "1.7",
+      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/salawat-1.7/salawat-1.7.apk",
+      "md5": "a68c29e4a5a5643d66e1cbd03507b0ef",
+      "size": 427144,
+      "note": ""
+    }
+  ]
+}
