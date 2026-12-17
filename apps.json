@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "apps": [
     {
       "id": "kasban",
@@ -16,12 +16,12 @@
     {
       "id": "monadi",
       "name": "المنادي",
-      "versionCode": 85,
-      "versionName": "2.74",
-      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.74/monadi-2.74.apk",
-      "md5": "08d1840af8f420ea9ed3ced283183c04",
+      "versionCode": 87,
+      "versionName": "2.76",
+      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.76/AlMonadi.apk",
+      "md5": "41123bde40826472bbd2579edff4c4a0",
       "size": 19404188,
-      "note": "إصلاح صوت الإقامة: إشعار مكتوب صح، ولو الصوت مطلعش بيقولك السبب.",
+      "note": "إضافة إيقاف مؤقت ونهائي لصوت الأذكار، وإيقافه عند مغادرة الشاشة أو التطبيق.",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/FX2T4hzFMYQ"
     },
