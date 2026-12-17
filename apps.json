@@ -16,11 +16,11 @@
     {
       "id": "monadi",
       "name": "المنادي",
-      "versionCode": 77,
-      "versionName": "2.66",
-      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.66/monadi-2.66.apk",
-      "md5": "d14e0a6b2aa9fd49dca01c67a884d539",
-      "size": 19391900,
+      "versionCode": 78,
+      "versionName": "2.67",
+      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/monadi-2.67/monadi-2.67.apk",
+      "md5": "ce05a57832efbfbbd55741471dcaea1f",
+      "size": 19395996,
       "note": "إصلاح صوت الإقامة: إشعار مكتوب صح، ولو الصوت مطلعش بيقولك السبب.",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/FX2T4hzFMYQ"
