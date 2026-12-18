@@ -4,16 +4,16 @@
     {
       "id": "kasban",
       "name": "كسبان برو",
-      "versionCode": 84,
-      "versionName": "3.57",
+      "versionCode": 85,
+      "versionName": "3.58",
       "download": "https://kasban-api.kasban.workers.dev/dl/kasban-sub.apk",
-      "md5": "f7d42b74f7d5d1007335a8a7d26c1517",
-      "size": 10209484,
+      "md5": "13d36ddd73492fe04aeac69ebff614b4",
+      "size": 10405588,
       "note": "تحديث البرنامج بقى من جوه التطبيق، وشاشة «معلومات عني» فيها المدونة والواتساب.",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/Hf_OnUWpeKo",
       "web": "https://kasban-api.kasban.workers.dev/app",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "id": "monadi",
