@@ -52,6 +52,19 @@
       "note": "برنامج حسابات محلات الكاش: إيداع، سحب، تحويل، دفع فواتير، وعمولة تحددها بنفسك.",
       "supportPhone": "+201031761420",
       "date": "2026-12-18"
+    },
+    {
+      "id": "bday",
+      "name": "مفكرة عيد ميلاد",
+      "versionCode": 4,
+      "versionName": "1.1.2",
+      "download": "https://kasban-api.kasban.workers.dev/dl/bday.apk",
+      "md5": "b5248586c51eeb3cb8d1eaf9b20c5c05",
+      "size": 86796,
+      "note": "تواريخ ميلاد العيلة كلها في مكان واحد، مع إشعار يومي على موبايلك وتزامن على كل أجهزتك.",
+      "supportPhone": "+201031761420",
+      "web": "https://kasban-api.kasban.workers.dev/bday/",
+      "date": "2026-12-18"
     }
   ]
 }
