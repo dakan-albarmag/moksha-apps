@@ -41,12 +41,12 @@
     {
       "id": "cashaty",
       "name": "كاشاتي برو",
-      "versionCode": 14,
-      "versionName": "1.12",
-      "download": "https://dakan-kasban.pages.dev/cashaty-pro-1.12.apk",
-      "md5": "4178af0e9fe3404ce7a50810cae9c1f1",
+      "versionCode": 15,
+      "versionName": "1.13",
+      "download": "https://dakan-kasban.pages.dev/cashaty-pro-1.13.apk",
+      "md5": "875113b41f8058d3e8a67c63ee3ab628",
       "size": 357471,
-      "note": "برنامج حسابات محلات الكاش: إيداع، سحب، تحويل، دفع فواتير، وعمولة تلقائية.",
+      "note": "برنامج حسابات محلات الكاش: إيداع، سحب، تحويل، دفع فواتير، وعمولة تحددها بنفسك.",
       "supportPhone": "+201031761420"
     }
   ]
