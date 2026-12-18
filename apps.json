@@ -37,6 +37,17 @@
       "note": "شاشة «معلومات عني» + تحديث من جوه التطبيق.",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/OV2Wj4mE9wY"
+    },
+    {
+      "id": "cashaty",
+      "name": "كاشاتي برو",
+      "versionCode": 14,
+      "versionName": "1.12",
+      "download": "https://dakan-kasban.pages.dev/cashaty-pro-1.12.apk",
+      "md5": "4178af0e9fe3404ce7a50810cae9c1f1",
+      "size": 357471,
+      "note": "برنامج حسابات محلات الكاش: إيداع، سحب، تحويل، دفع فواتير، وعمولة تلقائية.",
+      "supportPhone": "+201031761420"
     }
   ]
 }
