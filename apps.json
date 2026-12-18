@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "apps": [
     {
       "id": "kasban",
@@ -18,15 +18,15 @@
     {
       "id": "monadi",
       "name": "المنادي",
-      "versionCode": 121,
-      "versionName": "3.10",
-      "download": "https://dakan-dl.pages.dev/AlMonadi-3.10.apk",
-      "md5": "6dbe9d686884146d932fd810a0605bbe",
-      "size": 20884889,
+      "versionCode": 122,
+      "versionName": "3.11",
+      "download": "https://kasban-api.kasban.workers.dev/dl/adhan.apk",
+      "md5": "221f591c6186419e3aae9cccf963cd1f",
+      "size": 20888985,
       "note": "تحكم صوت الأذكار: تشغيل وإيقاف فقط",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/FX2T4hzFMYQ",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "id": "salawat",
