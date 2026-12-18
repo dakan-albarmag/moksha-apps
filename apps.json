@@ -12,42 +12,46 @@
       "note": "تحديث البرنامج بقى من جوه التطبيق، وشاشة «معلومات عني» فيها المدونة والواتساب.",
       "supportPhone": "+201031761420",
       "video": "https://youtu.be/Hf_OnUWpeKo",
-      "web": "https://kasban-web.pages.dev"
+      "web": "https://kasban-web.pages.dev",
+      "date": "2026-12-18"
     },
     {
       "id": "monadi",
       "name": "المنادي",
-      "versionCode": 112,
-      "versionName": "3.01",
-      "download": "https://dakan-dl.pages.dev/AlMonadi-3.01.apk",
-      "md5": "d0723a01889c27e2df88a07e047ec31c",
-      "size": 20876697,
+      "versionCode": 115,
+      "versionName": "3.04",
+      "download": "https://dakan-dl.pages.dev/AlMonadi-3.04.apk",
+      "md5": "a6fcbdc6f874e1d95771fd9686949a85",
+      "size": 20880793,
       "note": "تحكم صوت الأذكار: تشغيل وإيقاف فقط",
       "supportPhone": "+201031761420",
-      "video": "https://youtu.be/FX2T4hzFMYQ"
+      "video": "https://youtu.be/FX2T4hzFMYQ",
+      "date": "2026-12-18"
     },
     {
       "id": "salawat",
       "name": "الصلاة على الحبيب",
-      "versionCode": 10,
-      "versionName": "1.9",
-      "download": "https://github.com/dakan-albarmag/moksha-apps/releases/download/salawat-1.9/Salawat.apk",
-      "md5": "37784b0f8566248691f8ab37beb65d3b",
-      "size": 431240,
+      "versionCode": 11,
+      "versionName": "1.10",
+      "download": "https://dakan-kasban.pages.dev/salawat-1.10.apk",
+      "md5": "76613e0fe2e04f29b22f1b14fa6da26a",
+      "size": 435336,
       "note": "شاشة «معلومات عني» + تحديث من جوه التطبيق.",
       "supportPhone": "+201031761420",
-      "video": "https://youtu.be/OV2Wj4mE9wY"
+      "video": "https://youtu.be/OV2Wj4mE9wY",
+      "date": "2026-12-18"
     },
     {
       "id": "cashaty",
       "name": "كاشاتي برو",
-      "versionCode": 16,
-      "versionName": "1.14",
-      "download": "https://dakan-kasban.pages.dev/cashaty-pro-1.14.apk",
-      "md5": "8b0b5c0d46d844ae3254805609c4d56c",
-      "size": 374399,
+      "versionCode": 17,
+      "versionName": "1.15",
+      "download": "https://dakan-kasban.pages.dev/cashaty-pro-1.15.apk",
+      "md5": "e73469fb0f2438fc0065f9277b4533a7",
+      "size": 382591,
       "note": "برنامج حسابات محلات الكاش: إيداع، سحب، تحويل، دفع فواتير، وعمولة تحددها بنفسك.",
-      "supportPhone": "+201031761420"
+      "supportPhone": "+201031761420",
+      "date": "2026-12-18"
     }
   ]
 }
