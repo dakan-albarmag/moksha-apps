@@ -65,6 +65,18 @@
       "supportPhone": "+201031761420",
       "web": "https://kasban-api.kasban.workers.dev/bday/",
       "date": "2026-12-18"
+    },
+    {
+      "id": "dakan",
+      "name": "دكان البرامج",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "download": "https://kasban-api.kasban.workers.dev/dl/dakan.apk",
+      "md5": "2644249dae254d1b93fd0d5d760e5a0d",
+      "size": 75392,
+      "note": "كل برامج دكان البرامج في تطبيق واحد — جديد كل فترة.",
+      "supportPhone": "+201031761420",
+      "date": "2026-12-19"
     }
   ]
 }
